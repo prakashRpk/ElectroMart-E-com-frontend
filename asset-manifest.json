@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/ElectroMart-E-com-frontend/static/css/main.7d5792cd.css",
+    "main.js": "/ElectroMart-E-com-frontend/static/js/main.0b1671ca.js",
+    "static/js/453.ce482254.chunk.js": "/ElectroMart-E-com-frontend/static/js/453.ce482254.chunk.js",
+    "static/media/Aadvi-logo.png": "/ElectroMart-E-com-frontend/static/media/Aadvi-logo.391cb09fed9e3ccf27bb.png",
+    "index.html": "/ElectroMart-E-com-frontend/index.html",
+    "main.7d5792cd.css.map": "/ElectroMart-E-com-frontend/static/css/main.7d5792cd.css.map",
+    "main.0b1671ca.js.map": "/ElectroMart-E-com-frontend/static/js/main.0b1671ca.js.map",
+    "453.ce482254.chunk.js.map": "/ElectroMart-E-com-frontend/static/js/453.ce482254.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7d5792cd.css",
+    "static/js/main.0b1671ca.js"
+  ]
+}
