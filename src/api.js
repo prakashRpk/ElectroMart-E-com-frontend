@@ -1,3 +1,4 @@
+// export const BASE_URL = process.env.REACT_APP_API_URL || "https://electromart-e-com-backend.onrender.com";
 export const BASE_URL = process.env.REACT_APP_API_URL || "https://electromart-e-com-backend.onrender.com";
 export const MAIL_URL = process.env.REACT_MAIL || "https://server-e.vercel.app";
 // export const BASE_URL = process.env.REACT_APP_API_URL || "https://server-e-fx6s.onrender.com";
